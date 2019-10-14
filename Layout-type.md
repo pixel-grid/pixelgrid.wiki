@@ -184,3 +184,34 @@ initializeGrid([{ grids: [grid] }]);
 ```
 
 ![image](https://user-images.githubusercontent.com/800755/66730227-b9effb80-ee69-11e9-91fa-3b1bfbf0c4f6.png)
+
+# Rows (center)
+
+Centered rows grid.
+
+| Property | Default Value | Description |
+| -------- | ------------- | ----------- |
+| `count`  | `(no)`        | Count of rows. |
+| `gutter` | `(no)`        | Space between rows in pixels. |
+| `height` | `(no)`        | Row height in pixels. |
+| `color`  | `(no)`        | Color code for grid lines. |
+| `opacity`| `1`           | Opacity of the grid line _(0 - 0%, 0.5 - 50%, 1 - 100%, etc)_ |
+
+Use `IRowsCenterGrid` type to define this type of grid:
+
+```typescript
+import { IRowsCenterGrid, initializeGrid } from '@sergeyzwezdin/pixelgrid';
+
+const grid = {
+    type: 'rows-center',
+    color: '#78909C',
+    opacity: 1,
+    count: 8,
+    gutter: 16,
+    height: 32
+} as IRowsCenterGrid;
+
+initializeGrid([{ grids: [grid] }]);
+```
+
+![image](https://user-images.githubusercontent.com/800755/66730309-44385f80-ee6a-11e9-89fe-d81098289d09.png)
