@@ -153,3 +153,34 @@ initializeGrid([{ grids: [grid] }]);
 ```
 
 ![image](https://user-images.githubusercontent.com/800755/66730159-48b04880-ee69-11e9-91eb-f5060432ef77.png)
+
+# Rows (stretch)
+
+Rows grid stretched to 100% height.
+
+| Property | Default Value | Description |
+| -------- | ------------- | ----------- |
+| `count`  | `(no)`        | Count of rows. |
+| `gutter` | `(no)`        | Space between rows in pixels. |
+| `margin` | `(no)`        | Top/bottom margin of grid in pixels. |
+| `color`  | `(no)`        | Color code for grid lines. |
+| `opacity`| `1`           | Opacity of the grid line _(0 - 0%, 0.5 - 50%, 1 - 100%, etc)_ |
+
+Use `IRowsStretchGrid` type to define this type of grid:
+
+```typescript
+import { IRowsStretchGrid, initializeGrid } from '@sergeyzwezdin/pixelgrid';
+
+const grid = {
+    type: 'rows-stretch',
+    color: '#78909C',
+    opacity: 1,
+    count: 8,
+    gutter: 32,
+    margin: 16
+} as IRowsStretchGrid;
+
+initializeGrid([{ grids: [grid] }]);
+```
+
+![image](https://user-images.githubusercontent.com/800755/66730227-b9effb80-ee69-11e9-91fa-3b1bfbf0c4f6.png)
