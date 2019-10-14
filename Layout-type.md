@@ -56,3 +56,35 @@ initializeGrid([{ grids: [grid] }]);
 ```
 
 ![image](https://user-images.githubusercontent.com/800755/66729857-84e2a980-ee67-11e9-85ac-30fc338fcebf.png)
+
+
+# Columns (center)
+
+Centered columns grid.
+
+| Property | Default Value | Description |
+| -------- | ------------- | ----------- |
+| `count`  | `(no)`        | Count of columns. |
+| `gutter` | `(no)`        | Space between columns in pixels. |
+| `width`  | `(no)`        | Coulmn width in pixels. |
+| `color`  | `(no)`        | Color code for grid lines. |
+| `opacity`| `1`           | Opacity of the grid line _(0 - 0%, 0.5 - 50%, 1 - 100%, etc)_ |
+
+Use `IColumnsCenterGrid` type to define this type of grid:
+
+```typescript
+import { IColumnsCenterGrid, initializeGrid } from '@sergeyzwezdin/pixelgrid';
+
+const grid = {
+    type: 'columns-center',
+    color: '#78909C',
+    opacity: 1,
+    count: 8,
+    gutter: 32,
+    width: 64
+} as IColumnsCenterGrid;
+
+initializeGrid([{ grids: [grid] }]);
+```
+
+![image](https://user-images.githubusercontent.com/800755/66729986-1fdb8380-ee68-11e9-95c9-e1ee9c37cd6f.png)
