@@ -70,5 +70,8 @@ Alternatively, you can install PixelGrid as a browser extension. Following exten
 - [Opera browser](https://addons.opera.com/ru/extensions/details/pixelgrid/)
 - [Yandex browser](https://addons.opera.com/ru/extensions/details/pixelgrid/)
 
-To activate the extension, click PixelGrid icon and select "Enable grid" switch.
+To activate the extension, click PixelGrid icon and select "Enable grid" switch:
 
+<img width="565" alt="pixelgrid-extension" src="https://user-images.githubusercontent.com/800755/66729188-34694d00-ee63-11e9-8fe7-cbd685eb2f70.png">
+
+Click "Edit Presets" button to edit the grid layout. See [Layout type](https://github.com/pixel-grid/pixelgrid/wiki/Layout-type).
