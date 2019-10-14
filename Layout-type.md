@@ -11,8 +11,17 @@ Grid cells with fixed `width`/`height`.
 
 Use `IGrid` type to define this type of grid:
 
-```javascript
-import { IGrid } from '@sergeyzwezdin/pixelgrid';
+```typescript
+import { IGrid, initializeGrid } from '@sergeyzwezdin/pixelgrid';
+
+const grid = {
+    type: 'grid',
+    color: '#78909C',
+    opacity: 1,
+    size: 24
+} as IGrid;
+
+initializeGrid([{ grids: [grid] }]);
 ```
 
 ![image](https://user-images.githubusercontent.com/800755/66729556-962ab680-ee65-11e9-9fb8-8c4d3294d689.png)
