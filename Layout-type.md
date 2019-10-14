@@ -215,3 +215,36 @@ initializeGrid([{ grids: [grid] }]);
 ```
 
 ![image](https://user-images.githubusercontent.com/800755/66730309-44385f80-ee6a-11e9-89fe-d81098289d09.png)
+
+# Rows (top)
+
+Rows grid aligned to the top.
+
+| Property | Default Value | Description |
+| -------- | ------------- | ----------- |
+| `count`  | `auto`        | Count of rows. If not defined, the grid will fulfill all available space. |
+| `gutter` | `(no)`        | Space between rows in pixels. |
+| `offset` | `(no)`        | Offset of grid from the top in pixels. |
+| `height` | `(no)`        | Row height in pixels. |
+| `color`  | `(no)`        | Color code for grid lines. |
+| `opacity`| `1`           | Opacity of the grid line _(0 - 0%, 0.5 - 50%, 1 - 100%, etc)_ |
+
+Use `IRowsTopGrid` type to define this type of grid:
+
+```typescript
+import { IRowsTopGrid, initializeGrid } from '@sergeyzwezdin/pixelgrid';
+
+const grid = {
+    type: 'rows-top',
+    color: '#78909C',
+    opacity: 1,
+    count: 8,
+    gutter: 16,
+    offset: 16,
+    height: 32
+} as IRowsTopGrid;
+
+initializeGrid([{ grids: [grid] }]);
+```
+
+![image](https://user-images.githubusercontent.com/800755/66730351-ac874100-ee6a-11e9-93f4-e4a7e1845261.png)
