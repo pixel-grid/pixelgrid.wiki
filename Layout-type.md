@@ -88,7 +88,7 @@ initializeGrid([{ grids: [grid] }]);
 
 ![image](https://user-images.githubusercontent.com/800755/66729986-1fdb8380-ee68-11e9-95c9-e1ee9c37cd6f.png)
 
-# Columns (Left)
+# Columns (left)
 
 Columns grid aligned to the left.
 
@@ -120,3 +120,36 @@ initializeGrid([{ grids: [grid] }]);
 ```
 
 ![image](https://user-images.githubusercontent.com/800755/66730084-ca53a680-ee68-11e9-9fd2-cfad9b6d3ca7.png)
+
+# Columns (right)
+
+Columns grid aligned to the right.
+
+| Property | Default Value | Description |
+| -------- | ------------- | ----------- |
+| `count`  | `auto`        | Count of columns. If not defined, the grid will fulfill all available space. |
+| `gutter` | `(no)`        | Space between columns in pixels. |
+| `offset` | `(no)`        | Offset of grid from the right in pixels. |
+| `width`  | `(no)`        | Coulmn width in pixels. |
+| `color`  | `(no)`        | Color code for grid lines. |
+| `opacity`| `1`           | Opacity of the grid line _(0 - 0%, 0.5 - 50%, 1 - 100%, etc)_ |
+
+Use `IColumnsRightGrid` type to define this type of grid:
+
+```typescript
+import { IColumnsRightGrid, initializeGrid } from '@sergeyzwezdin/pixelgrid';
+
+const grid = {
+    type: 'columns-right',
+    color: '#78909C',
+    opacity: 1,
+    count: 8,
+    gutter: 32,
+    offset: 16,
+    width: 64
+} as IColumnsRightGrid;
+
+initializeGrid([{ grids: [grid] }]);
+```
+
+![image](https://user-images.githubusercontent.com/800755/66730159-48b04880-ee69-11e9-91eb-f5060432ef77.png)
