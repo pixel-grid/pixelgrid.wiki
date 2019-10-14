@@ -57,7 +57,6 @@ initializeGrid([{ grids: [grid] }]);
 
 ![image](https://user-images.githubusercontent.com/800755/66729857-84e2a980-ee67-11e9-85ac-30fc338fcebf.png)
 
-
 # Columns (center)
 
 Centered columns grid.
@@ -88,3 +87,36 @@ initializeGrid([{ grids: [grid] }]);
 ```
 
 ![image](https://user-images.githubusercontent.com/800755/66729986-1fdb8380-ee68-11e9-95c9-e1ee9c37cd6f.png)
+
+# Columns (Left)
+
+Columns grid aligned to the left.
+
+| Property | Default Value | Description |
+| -------- | ------------- | ----------- |
+| `count`  | `auto`        | Count of columns. If not defined, the grid will fulfill all available space. |
+| `gutter` | `(no)`        | Space between columns in pixels. |
+| `offset` | `(no)`        | Offset of grid from the left in pixels. |
+| `width`  | `(no)`        | Coulmn width in pixels. |
+| `color`  | `(no)`        | Color code for grid lines. |
+| `opacity`| `1`           | Opacity of the grid line _(0 - 0%, 0.5 - 50%, 1 - 100%, etc)_ |
+
+Use `IColumnsLeftGrid` type to define this type of grid:
+
+```typescript
+import { IColumnsLeftGrid, initializeGrid } from '@sergeyzwezdin/pixelgrid';
+
+const grid = {
+    type: 'columns-left',
+    color: '#78909C',
+    opacity: 1,
+    count: 8,
+    gutter: 32,
+    offset: 16,
+    width: 64
+} as IColumnsLeftGrid;
+
+initializeGrid([{ grids: [grid] }]);
+```
+
+![image](https://user-images.githubusercontent.com/800755/66730084-ca53a680-ee68-11e9-9fd2-cfad9b6d3ca7.png)
