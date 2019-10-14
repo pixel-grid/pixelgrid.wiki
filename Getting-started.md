@@ -64,5 +64,11 @@ The other properties of the grid definition object depend on the grid layout typ
 
 # Browser extension
 
-TODO
+Alternatively, you can install PixelGrid as a browser extension. Following extensions are available:
+- [Google Chrome](https://chrome.google.com/webstore/detail/pixelgrid/chfoojhjeehllcanheedojdmdophcdig)
+- [Mozilla Firefox](https://addons.mozilla.org/en-US/firefox/addon/pixelgrid/)
+- [Opera browser](https://addons.opera.com/ru/extensions/details/pixelgrid/)
+- [Yandex browser](https://addons.opera.com/ru/extensions/details/pixelgrid/)
+
+To activate the extension, click PixelGrid icon and select "Enable grid" switch.
 
