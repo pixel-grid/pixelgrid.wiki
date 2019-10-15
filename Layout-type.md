@@ -34,7 +34,7 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66729556-962ab680-ee65-11e9-9fb8-8c4d3294d689.png)
+![image](https://user-images.githubusercontent.com/800755/66798280-e7e74580-ef26-11e9-91c9-5031301def04.png)
 
 # Columns (stretch)
 
