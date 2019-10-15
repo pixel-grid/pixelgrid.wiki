@@ -58,14 +58,14 @@ const grid = {
     color: '#78909C',
     opacity: 1,
     count: 8,
-    gutter: 32,
-    margin: 48
+    gutter: 16,
+    margin: 16
 } as IColumnsStretchGrid;
 
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66729857-84e2a980-ee67-11e9-85ac-30fc338fcebf.png)
+![image](https://user-images.githubusercontent.com/800755/66798452-722fa980-ef27-11e9-965e-3ec1f2759720.png)
 
 # Columns (center)
 
@@ -96,7 +96,7 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66729986-1fdb8380-ee68-11e9-95c9-e1ee9c37cd6f.png)
+![image](https://user-images.githubusercontent.com/800755/66798564-d94d5e00-ef27-11e9-9878-e1e09d826d70.png)
 
 # Columns (left)
 
@@ -129,7 +129,7 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66730084-ca53a680-ee68-11e9-9fd2-cfad9b6d3ca7.png)
+![image](https://user-images.githubusercontent.com/800755/66798624-1154a100-ef28-11e9-90a5-09b29993855f.png)
 
 # Columns (right)
 
@@ -162,7 +162,7 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66730159-48b04880-ee69-11e9-91eb-f5060432ef77.png)
+![image](https://user-images.githubusercontent.com/800755/66798691-4bbe3e00-ef28-11e9-8fdb-0545d690f6a8.png)
 
 # Rows (stretch)
 
@@ -193,7 +193,7 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66730227-b9effb80-ee69-11e9-91fa-3b1bfbf0c4f6.png)
+![image](https://user-images.githubusercontent.com/800755/66798775-86c07180-ef28-11e9-9b9a-c60fa1b867e3.png)
 
 # Rows (center)
 
@@ -224,7 +224,7 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66730309-44385f80-ee6a-11e9-89fe-d81098289d09.png)
+![image](https://user-images.githubusercontent.com/800755/66798928-d4d57500-ef28-11e9-9608-be0eeaa5f581.png)
 
 # Rows (top)
 
@@ -257,7 +257,7 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66730351-ac874100-ee6a-11e9-93f4-e4a7e1845261.png)
+![image](https://user-images.githubusercontent.com/800755/66799039-06e6d700-ef29-11e9-8297-972ca110e759.png)
 
 # Rows (bottom)
 
@@ -290,4 +290,4 @@ const grid = {
 initializeGrid([{ grids: [grid] }]);
 ```
 
-![image](https://user-images.githubusercontent.com/800755/66730403-f708bd80-ee6a-11e9-9198-3f1f2a939691.png)
+![image](https://user-images.githubusercontent.com/800755/66799097-35fd4880-ef29-11e9-9fc9-9934f37933ef.png)
