@@ -62,6 +62,23 @@ In addition to `type` property, there are two properties to define grid color:
 
 The other properties of the grid definition object depend on the grid layout type. See [Layout type](https://github.com/pixel-grid/pixelgrid/wiki/Layout-type).
 
+There are another parameter for `initializeGrid()` function. It allows defining additional options while creating grid:
+
+|Property|Default value|Description|
+|--------|-------------|-----------|
+|`zIndex`|`(no)`|`z-index` for grid container|
+|`useRem`|`false`|Whether need to use `rem` units instead of `px` while defining grid elements|
+|`remRootValue`|`(auto)`|If use REM, defines the base root value of font-size. If not specified, will be calculated automatically based on `document.body` element.|
+
+```typescript
+initializeGrid(presets, {
+    zIndex: 10000,
+    useRem: true,
+    remRootValue: 16
+});
+```
+
+
 # Browser extension
 
 Alternatively, you can install PixelGrid as a browser extension. Following extensions are available:
