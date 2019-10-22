@@ -15,10 +15,10 @@ To contribute your code use following approach:
 
 1. [Fork](https://help.github.com/en/articles/fork-a-repo) the repository
 2. Do all work in `development` branch. If necessary, create a new branch from `development`.
-3. Use [Yarn](https://yarnpkg.com/) to manage the packages.
-4. Run `yarn install` to install packages for the appropriate project.
+3. Use NPM to manage the packages.
+4. Run `npm install` to install packages for the appropriate project.
 5. Make your changes. If there are bugs or new functionality, create unit tests to cover it.
-6. Ensure that everything is still working by running `yarn lint` and `yarn test`.
+6. Ensure that everything is still working by running `npm run lint` and `npm run test`.
 7. If you're sure that you are ready to publish your changes, commit and push it to your forked repo.
 8. [Create a pull request](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) into the main repo.
 
@@ -26,20 +26,20 @@ To contribute your code use following approach:
 
 There are [test page](https://github.com/pixel-grid/pixelgrid/tree/master/html) inside the main project to test functionality on the fly. You can also use unit tests while working on the code.
 
-To run and open test page, start `yarn start` command. It will use Webpack Dev Server to serve the content of the page.
+To run and open test page, start `npm run start` command. It will use Webpack Dev Server to serve the content of the page.
 
-To produce a final bundle, use `yarn build` command. Once it has done, the `dist` folder will contain result package content.
+To produce a final bundle, use `npm run build` command. Once it has done, the `dist` folder will contain result package content.
 
 
 ## PixelGrid browser extension
 
-Browser extension based on React/Redux. To run it, use `yarn start` command. It will open the UI, but adding the grid to the pack will not work in this mode.
+Browser extension based on React/Redux. To run it, use `npm run start` command. It will open the UI, but adding the grid to the pack will not work in this mode.
 
 To debug the browser extension, you'll need to create a package. Use the following commands to build it:
 
-- `yarn package:chrome` to build Chrome extension
-- `yarn package:firefox` to build Firefox extension
-- `yarn package:opera` to build Opera/Yandex browser extension
-- `yarn package:edge` to build Edge extension
+- `npm run package:chrome` to build Chrome extension
+- `npm run package:firefox` to build Firefox extension
+- `npm run package:opera` to build Opera/Yandex browser extension
+- `npm run package:edge` to build Edge extension
 
 Once it's built, load to extension into the browser to debug it.
