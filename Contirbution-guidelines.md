@@ -2,7 +2,7 @@ If you want to help the project by contributing the code, you're welcome. Any im
 
 There are three main projects:
 - [pixelgrid](https://github.com/pixel-grid/pixelgrid) - the main project that contains core functionality to build the grid and add it to a website layout. Distributed as an npm package.
-- [browser-extension](https://github.com/pixel-grid/browser-extension) - the project that contains UI for browser extensions (react/redux stack is used).
+- [pixelgrid-browser](https://github.com/pixel-grid/pixelgrid-browser) - the project that contains UI for browser extensions (react/redux stack is used).
 - [pixel-grid.github.io](https://github.com/pixel-grid/pixel-grid.github.io) - the repo that contains source code of [pixelgrid.zwezdin.com](https://pixelgrid.zwezdin.com) website. If you found a typo on the website, feel free to contribute to this repo.
 
 # Common rules
