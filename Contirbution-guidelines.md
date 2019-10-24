@@ -13,14 +13,20 @@ All codes based on Typescript. Please, don't try to skip it by using `any`.
 
 To contribute your code use following approach:
 
-1. [Fork](https://help.github.com/en/articles/fork-a-repo) the repository
+1. [Fork](https://help.github.com/en/articles/fork-a-repo) and clone the repository
 2. Do all work in `development` branch. If necessary, create a new branch from `development`.
-3. Use NPM to manage the packages.
-4. Run `npm install` to install packages for the appropriate project.
-5. Make your changes. If there are bugs or new functionality, create unit tests to cover it.
-6. Ensure that everything is still working by running `npm run lint` and `npm run test`.
-7. If you're sure that you are ready to publish your changes, commit and push it to your forked repo.
+3. Use NPM to manage the packages. Run `npm install` to install packages for the appropriate project.
+4. Make your changes. If there are bugs or new functionality, create unit tests to cover it.
+5. Ensure that everything is still working by running `npm run lint` and `npm run test`.
+6. Format your code by running `npm run format`.
+7. Commit and push your changes to the forked repo.
 8. [Create a pull request](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) into the main repo.
+
+Follow the best practices while you working on your changes:
+- Update `README.md` file, if necessary. Mention in your PR that Wiki should be updated as well.
+- Write an informative commit message.
+- Do single thing per pull request. If you want to contribute a few features or bugfixes, create separate pull request for each.
+- Do not update version in `package.json` - it will be updated during publishing.
 
 ## PixelGrid main package
 
